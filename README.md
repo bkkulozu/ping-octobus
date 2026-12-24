@@ -7,6 +7,6 @@ Sitelerin durumuna göre ruh hali değişen repo hayvanı.
 | Site | Durum |
 |---|---|
 | https://github.com | ✅ |
-| https://www.wikipedia.org | ✅ |
+| https://www.google.com | ✅ |
 
-Son kontrol: 2026-12-24 21:05 UTC
+Son kontrol: 2026-12-24 21:07 UTC
